@@ -1,0 +1,3 @@
+## 2024-05-22 - Hamburger Menu Accessibility
+**Learning:** Found an accessibility issue pattern where toggle buttons controlling expandable content (e.g., hamburger menu) lacked `aria-expanded`, `aria-controls`, and `aria-label` attributes. The inner SVG icon also lacked `aria-hidden="true"`, causing redundant screen reader announcements.
+**Action:** When adding or modifying toggle buttons for expandable menus, ensure to explicitly set `aria-expanded` reflecting the menu's state, `aria-controls` linked to the container's `id`, `aria-label` for screen reader description, and `aria-hidden="true"` on decorative inner elements like SVGs.
