@@ -42,6 +42,9 @@ export function UserBadge() {
         <div style={{ position: 'relative' }}>
             <button
                 onClick={() => setShowMenu(!showMenu)}
+                aria-label={t('auth.userMenu', 'User menu')}
+                aria-expanded={showMenu}
+                aria-controls="user-menu-content"
                 style={{
                     background: 'rgba(200,164,110,0.12)',
                     border: '1px solid rgba(200,164,110,0.3)',
@@ -79,7 +82,9 @@ export function UserBadge() {
                         style={{ position: 'fixed', inset: 0, zIndex: 149 }}
                         onClick={() => setShowMenu(false)}
                     />
-                    <div style={{
+                    <div
+                        id="user-menu-content"
+                        style={{
                         position: 'absolute', top: '100%', right: 0, marginTop: 6,
                         background: '#2a2a40', border: '1px solid #444', borderRadius: 10,
                         padding: 6, minWidth: 140, zIndex: 150,
