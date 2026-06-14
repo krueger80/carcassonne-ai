@@ -9,9 +9,11 @@ interface ButtonProps {
     disabled?: boolean
     style?: React.CSSProperties
     title?: string
+    'aria-label'?: string
+    'aria-expanded'?: boolean
 }
 
-export function Button({ children, onClick, primary, danger, disabled, style, title }: ButtonProps) {
+export function Button({ children, onClick, primary, danger, disabled, style, title, 'aria-label': ariaLabel, 'aria-expanded': ariaExpanded }: ButtonProps) {
     return (
         <motion.button
             whileHover={!disabled ? { scale: 1.05 } : undefined}
@@ -22,6 +24,8 @@ export function Button({ children, onClick, primary, danger, disabled, style, ti
             }}
             title={title}
             disabled={disabled}
+            aria-label={ariaLabel}
+            aria-expanded={ariaExpanded}
             style={{
                 padding: '8px 16px',
                 borderRadius: 8,
