@@ -1,0 +1,3 @@
+## 2024-06-14 - Adding Accessibility to Icon-Only Buttons
+**Learning:** React wrapper components (like Button wrapping framer-motion's motion.button) need to explicitly pass down ARIA attributes (`aria-label`, `aria-expanded`, etc.) if they don't spread all properties, otherwise standard accessibility annotations on the wrapper will be silently discarded. Additionally, internal decorative SVGs within these buttons should use `aria-hidden="true"`.
+**Action:** When adding ARIA properties to shared UI components, explicitly add them to the TypeScript interface and map them to the underlying HTML element.

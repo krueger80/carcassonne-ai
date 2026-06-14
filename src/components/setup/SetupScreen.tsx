@@ -289,6 +289,7 @@ export function SetupScreen({ onCancel }: SetupScreenProps) {
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <button
           onClick={toggleLang}
+          aria-label={t('setup.languageToggle', 'Toggle Language')}
           style={{
             background: 'rgba(255,255,255,0.08)',
             border: '1px solid #555',
