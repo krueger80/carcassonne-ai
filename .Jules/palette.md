@@ -1,0 +1,3 @@
+## 2025-02-12 - Icon-Only Button Accessibility Pattern
+**Learning:** React elements with visual icons (like SVGs for hamburger menus) that are strictly decorative or standard icons need explicit `aria-label` attributes to be accessible, as their internal SVG content is often unreadable or poorly read by screen readers. Furthermore, the SVG elements themselves should have `aria-hidden="true"` to prevent screen readers from attempting to read their inner properties. Finally, elements that toggle expandable content need `aria-expanded` attributes.
+**Action:** When creating icon-only buttons, especially those that toggle UI content like menus or sidebars, always add a localized `aria-label`, an `aria-expanded` state, and ensure the interior icon uses `aria-hidden="true"`.
