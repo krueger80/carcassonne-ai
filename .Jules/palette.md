@@ -1,0 +1,3 @@
+## 2024-06-25 - ARIA attributes on game overlay menu
+**Learning:** Decorative emojis in interactive components (like menu buttons) should be explicitly hidden from screen readers using `aria-hidden="true"` wrapped in a `span` or similar element to prevent unexpected and confusing screen reader announcements. Additionally, toggleable menus should always use `aria-controls` to establish a programmatic relationship with the content they control.
+**Action:** When adding or reviewing dropdown menus or modals in the future, always verify the presence of `aria-expanded` on the trigger, `aria-controls` linking to the container's ID, and `aria-hidden="true"` on any decorative elements or icons.
